@@ -1,4 +1,3 @@
-- [Replit main-repl sync](replit-main-repl-sync.md) — platform sync rebases dirty commits back onto local HEAD during validation; use `GIT_TERMINAL_PROMPT=0 git fetch` + full origin/main history check to stay immune
 - [Corsair build verification](corsair-build.md) — reproduce Vercel build locally (`npm ci && npm run build`); Vercel API is SAML-locked; recurring CSS-import / framer-motion ease-tuple / useInView-margin breaks
 - [Corsair push pattern](corsair-push.md) — GitHub blob→tree→commit→PATCH pattern; file must be read from API first; anchor uniqueness is critical
 - [Corsair TypeScript unicode](corsair-ts-unicode.md) — TypeScript string literal \uXXXX escapes are stored as literal 6-char sequences; comments use real unicode; use surrounding ASCII context as anchors
@@ -14,7 +13,6 @@
 - [FSTS GitHub mirror push pattern](fsts-github-mirror.md) — GITHUB_PAT is the active secret (added Aug 2026); post-merge.sh accepts both GITHUB_PAT and legacy GITHUB_PERSONAL_ACCESS_TOKEN; gitPush(force:true) callback may be rejected by remote — shell git push via token is more reliable for force pushes
 - [post-merge filter-branch fix](post-merge-filter-branch-fix.md) — 4 confirmed root causes for recurring identity-check failures; must keep -d tmpdir, BRANCH ref (not HEAD), rm index.lock, and PUSH_RANGE using BRANCH
 - [Task-agent rebase stuck duplicate pick](task-agent-rebase-duplicate-pick.md) — parallel task-agent merges can leave an interactive rebase stuck on a commit that appears in both done and todo lists; fix with `git rebase --skip` (not --continue or --abort)
-- [Vercel alias & protection fix via Replit connector](vercel-connector-alias.md) — VERCEL_TOKEN is SAML-locked; use Replit's built-in Vercel connector (proposeIntegration + connectors.proxy) to assign aliases and patch project settings
 - [Pull external repo over scaffold](pull-external-repo-over-scaffold.md) — set origin + gitPull (merge fails on unrelated history but fetch succeeds), then `git reset --hard origin/<branch>`.
 - [FSTS-WOS security model](fsts-security-model.md) — full guard vocabulary for audits; CONVEX_TEST_MODE is a backdoor if set on prod; convex-test seeding trap.
 - [Convex deployment alignment](convex-deployment-alignment.md) — VITE_CONVEX_URL env var must match CONVEX_DEPLOY_KEY target (uncommon-cobra-336); stale clean-marlin-94 value caused "function not found" on new modules.

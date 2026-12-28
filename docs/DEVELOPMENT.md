@@ -1,3 +1,8 @@
+<!-- Replit retired from FSTS infrastructure (Batch 004 Addendum 001).
+     This file was previously `replit.md`, the Replit agent instruction file.
+     The runbook content is retained because it documents the development
+     workflow; it is no longer a Replit configuration or agent instruction. -->
+
 # FSTS Client Dashboard
 
 A multi-tenant client dashboard for managing site settings, integrations, and now CRM connectivity via the Operon Connector™.

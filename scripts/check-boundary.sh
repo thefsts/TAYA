@@ -422,7 +422,7 @@ fi
 #   a hard failure here. To add a new file to the known-violations list, you
 #   MUST also file a task to add the guard and link it in a comment.
 #
-# Reference: see "Access-denied guard convention" in replit.md.
+# Reference: see "Access-denied guard convention" in docs/DEVELOPMENT.md.
 # ---------------------------------------------------------------------------
 echo ""
 echo "[boundary-check] Checking for missing access-denied guards in site page components…"
@@ -487,7 +487,7 @@ if [ -d "$SITES_PAGES_DIR" ]; then
       echo "    $page_file"
       echo "    This page calls useQuery() but has no '=== null' branch."
       echo "    Add a null check that renders <ModuleAccessDenied> (or equivalent)."
-      echo "    See 'Access-denied guard convention' in replit.md for the required pattern."
+      echo "    See 'Access-denied guard convention' in docs/DEVELOPMENT.md for the required pattern."
       echo ""
       GUARD_FOUND=1
     fi
@@ -552,7 +552,7 @@ else
     echo ""
     echo "  Every page in src/pages/app/sites/ that calls useQuery() must include"
     echo "  a '=== null' branch rendering <ModuleAccessDenied> (or equivalent)."
-    echo "  See 'Access-denied guard convention' in replit.md for the template."
+    echo "  See 'Access-denied guard convention' in docs/DEVELOPMENT.md for the template."
     echo ""
   fi
   if [ "$IDENTITY_FOUND" -ne 0 ]; then
